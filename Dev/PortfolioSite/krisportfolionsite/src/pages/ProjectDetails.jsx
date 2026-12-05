@@ -1,0 +1,35 @@
+import React from 'react';
+import { useParams, Link } from 'react-router-dom';
+import './ProjectDetails.css';
+
+export const ProjectDetails = ({ projects, onImageClick }) => {
+    const { projectId } = useParams();
+
+    const project = projects.find((p) => p.id === projectId);
+
+    if (!project) return <h2>Project not found!</h2>;
+
+    return (
+        <div className="projectDetails">
+            <section className="banner">
+                <h1>{project.name}</h1>
+                <img src={project.image} alt="Image from project" onClick={()=> onImageClick(project.image)}></img>
+            </section>
+            <section className="gallery">
+                {/*Will map gallery later*/ }
+            </section>
+            <section className="projectPurpose">
+                <h2>Purpose</h2>
+                <p>{ project.purpose }</p>
+            </section>
+            <section className="projectAbout">
+                <h2>About</h2>
+                <p>{project.about}</p>
+            </section>
+            <section className="projectChallenges">
+                <h2>Challenges</h2>
+                <p>{project.challenges}</p>
+            </section>
+        </div>
+    );
+};

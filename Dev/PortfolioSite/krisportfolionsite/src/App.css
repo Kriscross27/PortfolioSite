@@ -4,14 +4,14 @@
     display: flex;
     flex-direction: column;
     gap: 24px;
-    align-items: center;
+    align-items : center;
     background-color: #130f22;
     z-index: 1000;
     border-bottom: 1px solid #231c3d;
     padding: 16px 40px;
 }
 
-body {
+.mainPage {
     margin: 0;
     background-image: linear-gradient(rgba(11, 7, 20, 0.92), rgba(11, 7, 20, 0.92)), url('./assets/FreeStarryBackground.jpg');
     background-size: cover;
@@ -47,7 +47,7 @@ html {
     scroll-behavior: smooth;
 }
 
-section {
+.mainPage section {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -279,4 +279,20 @@ section {
 .ProjectCard img {
     width: 100%;
     border-radius: 8px;
+}
+
+.moreInfo {
+    display: inline-block; /* Allows padding and margins to work properly on a link */
+    margin-top: 16px;
+    padding: 8px 16px;
+    background-color: #a855f7; /* Vibrant purple button background */
+    color: #ffffff; /* Crisp white text */
+    text-decoration: none; /* Removes default link underline */
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.moreInfo:hover {
+    background-color: #9333ea; /* Slightly deeper purple on hover */
 }
