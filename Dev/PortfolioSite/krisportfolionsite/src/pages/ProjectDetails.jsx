@@ -11,6 +11,7 @@ export const ProjectDetails = ({ projects, onImageClick }) => {
 
     return (
         <div className="projectDetails">
+            <Link to="/" className="back-btn">← Back to Portfolio</Link>
             {/*<section className="banner">
                 <h1>{project.name}</h1>
                 <img src={project.image} alt="Image from project" onClick={()=> onImageClick(project.image)}></img>

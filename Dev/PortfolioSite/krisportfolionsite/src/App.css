@@ -281,17 +281,47 @@ html {
 }
 
 .moreInfo {
-    display: inline-block; /* Allows padding and margins to work properly on a link */
+    display: inline-block;
     margin-top: 16px;
-    padding: 8px 16px;
-    background-color: #a855f7; /* Vibrant purple button background */
-    color: #ffffff; /* Crisp white text */
-    text-decoration: none; /* Removes default link underline */
-    border-radius: 6px;
+    color: #ffffff;
+    text-decoration: none;
     font-weight: 500;
-    transition: background-color 0.2s ease;
+    transition: color 0.2s ease, transform 0.2s ease;
 }
 
-.moreInfo:hover {
-    background-color: #9333ea; /* Slightly deeper purple on hover */
+    .moreInfo:hover {
+        color: #ffffff;
+        text-decoration: underline; 
+}
+
+@media (max-width: 768px) {
+   
+    .profile-image {
+        float: none;
+        display: block;
+        margin: 0 auto 24px auto;
+        width: 240px;
+        height: 280px;
+    }
+ 
+    .about {
+        margin-left: 0;
+        max-width: 100%;
+    }
+
+    .extraInfo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        padding: 0 10%;
+        box-sizing: border-box;
+    }
+
+        .extraInfo a {
+            word-break: break-all;
+        }
+
+    .home-page section {
+        padding-bottom: 60px;
+    }
 }

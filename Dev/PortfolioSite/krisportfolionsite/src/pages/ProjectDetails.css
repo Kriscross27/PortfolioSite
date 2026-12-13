@@ -66,3 +66,21 @@
     color: #cbd5e1;
     max-width: 800px; 
 }
+
+.back-btn {
+    display: inline-block;
+    margin-bottom: 24px;
+    padding: 8px 16px;
+    background-color: #130f22;
+    color: #c084fc;
+    border: 1px solid #231c3d;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+    .back-btn:hover {
+        border-color: #a855f7;
+        color: #ffffff;
+    }

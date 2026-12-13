@@ -106,7 +106,7 @@ const projects = [
         status: "Maintained",
         startDate: "N/A",
         endDate: "N/A",
-        image: "https://placeholder.com",
+        image: "N/A",
         github: "https://github.com/Kriscross27/PortfolioSite",
         purpose: `The purpose of this site is to showcase projects that I contributed to or developed myself that have meaningfully contributed to my growth as a developer.`,
         about: `As previously stated the site is meant to showcase my skills and projects. A miner's Haven was the first project I started that is listed here, 
