@@ -10,6 +10,27 @@ import certImage1 from './assets/csharpcert.png'
 import projectimage1 from './assets/AMinersHaven1.png'
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { ProjectDetails } from './pages/ProjectDetails'
+import amh1 from './assets/amh1.png'
+import amh2 from './assets/amh2.png'
+import amh3 from './assets/amh3.png'
+import amh4 from './assets/amh4.png'
+import amh5 from './assets/amh5.png'
+import amh6 from './assets/amh6.png'
+import amh7 from './assets/amh7.png'
+import amh8 from './assets/amh8.png'
+import amh9 from './assets/amh9.png'
+import amh10 from './assets/amh10.png'
+import kwillhome from './assets/kwillhome.png'
+import kwillhelp from './assets/kwillhelp.png'
+import kwillsignup from './assets/kwillsignup.png'
+import kwilllogin from './assets/kwilllogin.png'
+import kwillcharacterpage from './assets/kwillcharacterpage.png'
+import kwillcharactercreator from './assets/kwillcharactercreator.png'
+import kwillcharacter from './assets/kwillcharacter.png'
+import kwillexport from './assets/kwillexport.png'
+
+
+
 
 
 
@@ -21,13 +42,27 @@ const projects = [
         status: "Maintained",
         startDate: "February 2026",
         endDate: "May 2026",
-        image: "https://placeholder.com",
+        image: kwillhome,
         github: "https://github.com/rzhalsa/kwill",
-        purpose: "",
-        about: "",
-        challenges: "",
+        purpose: `Dnd is a table top game where immagination and creativity are a priority. One important part of dnd is creating your own character to interact 
+        with the world made by the dungeon master. To assist with this process, which could be difficult for new players, I with a group of 4 other students made a character sheet creator.`,
+        about: `I worked on this project with a group of 4 other students so a total of 5 including myself. I was excited that I was going to get to put my skills to the test when I heard
+        the group wanted to write the backend in C#. This project was a school project that we decided to work on for our capstone class, software engineering. In this class we used an agile
+        development enviroment and held scrum meetings twice a week. My tasks for the first sprint were to setup models for our mongoDB database, create the databse and have a rough api that
+        can fetch basic information the database. Throughout the other sprints I was making changes to our backend as needed by our frontend developers and developed a character sheet calculator
+        (Which was later replaced by something in the frontend that would make it easier). Eventually I tasked with setting up our login system in the backend and decided that postgre sql was
+        the best for our login system, as relationial databases have fixed data structure, better integrity and atomicy, and granular access control. This was one of my biggest learning experiences
+        and probably one of my favorite projects to work on.` ,
+        challenges: `The biggest challenge of this project was learning stuff like asp.net and entity framework core, which my knowledge of C# greatly assisted me with.`,
         banner: projectimage1,
-        gallery: [{image: projectimage1, caption: "a caption"}]
+        gallery: [{ image: kwillhome, caption: "The home page of Kwill which you land on upon opening the site." },
+            { image: kwillhelp, caption: "Help section of Kwill which will explain how the site works and how to navigate it." },
+            { image: kwillsignup, caption: "Allows you to create an account on Kwill." },
+            { image: kwilllogin, caption: "After creating an account you can use your email and password to sign back in" },
+            { image: kwillcharacterpage, caption: "The character page before you create a character" },
+            { image: kwillcharactercreator, caption: "Allows you to create a character using the information stored in our database" },
+            { image: kwillcharacter, caption: "The character page after a character has been created and saved to our database." },
+            { image: kwillexport, caption: "Kwill allows you to export your character sheet as json" }]
     },
     {
         id: "miners_haven",
@@ -38,11 +73,31 @@ const projects = [
         endDate: "N/A",
         image: projectimage1,
         github: "N/A",
-        purpose: "",
-        about: "",
-        challenges: "",
+        purpose: `I played a lot of incremental games when I was younger and I still play alot of them now. I find them relaxing and of course its satisfying to see a number keep climbing. 
+                    The purpose of this game is to showcase my favorite parts of the incremental genre and hopefully make something truly special.`,
+        about: `This project start out as a basic click to mine simulator where you got a pickaxe and you clicked on blocks of ore to obtain ore. I wanted it to be similiar to a game I played called
+        grass cutting incremental which was a game that had you walk around an cut grass. So I added a blue box at the player's feet and they could just walk around to collect ore. my first
+        challenge of this game is that the numbers would eventually get large, too large for roblox's number limit of 10^303 and the BigNumber class was too precise for what I needed. My solution
+        was to invent the zeroes class which used a base number that was contained to 12 digits and a zeroes number that would store how many zeroes the number had I then implemented my own math
+        functions, like exponentials, logarithms, addition, multiplication, etc. I would later find out that I wasnt the genius I thought I was and that I basically reinvented something called a
+        Montissa-exponent class though I am still happy I managed to get that myself without looking anything up. After that class was made I was able to run off with the game, I made a leveling system,
+        random ore spawning, many resets that would give resources or have milestones, a saving system, and automation and offline progress. This game was remade as mobile game in android studio
+        for a class project and is now being remade in unity to hopefully release on steam in 2027. The android version included a feature where you can shake your device to get a minature boost
+        to the ore you collect and animations for the miners that collect the ore for you.`,
+        challenges: `The initial challenge was trying to get the systems up. The randomization used a point system for the ores so the higher you go up in rank contributes to what ores can spawn
+        this caused issues early they as that number could only be increased so much after research I found a built in system that worked with this as long as I squished the numbers.`,
         banner: projectimage1,
-        gallery: [{ image: projectimage1, caption: "a caption" }]
+        gallery: [{ image: amh1, caption: "The start, you can collect ores by running into them with the box at your feet." },
+            { image: amh2, caption: "Collecting the ores levels you up and you can use collected ore to buy upgrades." },
+            { image: amh3, caption: "The door on the left opens up upon reaching level 50. Yoy can enter here and click prestige to reset for a boost." },
+            { image: amh4, caption: "Prestiging unlocks prestige upgrades and hints at a reset you can do at level 120" },
+            { image: amh5, caption: "Level 120 unlocks advertising. Advertising resets everything for reputation. After advertising once you start generating reputation on reaching level 120 without the need to advertise again." }
+            , { image: amh6, caption: "You can buy automation upgrades which will autobuy upgrades and automatically collect ore for you." },
+            { image: amh7, caption: "Increasing your rank allows for the chance of more valuable ores to spawn" },
+            { image: amh8, caption: "At level 230 you can create a mineshaft, a milestone reset where each milestone takes 10 more levels that the last to achieve, so mineshaft 2 will need level 240" },
+            { image: amh9, caption: "you can smelt your ore down into ingots at a base of log10 to buy ingots upgrades and buildings." },
+            { image: amh10, caption: "This is currently where the game ends. Descending will bring you into the deep dark which would be a mirror of the cavern layer, forcing you to jump between each layer to progress." }
+        ]
     },
     {
         id: "portfolio_site",
@@ -53,11 +108,14 @@ const projects = [
         endDate: "N/A",
         image: "https://placeholder.com",
         github: "https://github.com/Kriscross27/PortfolioSite",
-        purpose: "",
-        about: "",
-        challenges: "",
+        purpose: `The purpose of this site is to showcase projects that I contributed to or developed myself that have meaningfully contributed to my growth as a developer.`,
+        about: `As previously stated the site is meant to showcase my skills and projects. A miner's Haven was the first project I started that is listed here, 
+        and then it was Kwill and then this site pull it all together. This was my introduction into react and taught what react is good at. I had a lot of structures that were repeated throughout
+        the site such as the project cards on the front page and then the project pages themselves. Utilizing react I only had to create them once and then just fill in the information.`,
+        challenges: `There were no major challenges except for learning react while developing the site which was only an issue at the start of project afterwards it was smooth sailing.
+        The feature most difficult to implement would have to be the lightbox or the transition effects, as they used mutiple of reacts features that are interwoven together.`,
         banner: projectimage1,
-        gallery: [{ image: projectimage1, caption: "a caption" }]
+        gallery: [{ image: "", caption: "" }]
     }
     ]
 
@@ -103,7 +161,8 @@ function App() {
                         <h1 className="animate-item">ABOUT ME</h1>
                         <div className="AboutContent">
                             <img className="animate-item profile-image" src={profilePic}></img>
-                            <p className="animate-item about">Hello and Welcome!<br></br>My Name is Kristopher Duffy and I am an aspiring Software developer and game developer.
+                            <p className="animate-item about">Hello and Welcome!</p>
+                            <p className="animate-item about">My Name is Kristopher Duffy and I am an aspiring Software developer and game developer.
                                 My journey started in middle school when I wanted to learn how to create video games. I started off on a platform called roblox which made game development easy and accessable
                                 to anyone of any age. My first game was a simple platformer where the goal was for the player to climb a tower after that I worked on one of my most enjoyable projects, Mining icremental.
                                 A simple incremental game where you have to mine ore to buy upgrades and progress through the world. In highschool, I branched out and learned web development and a bit more about software

@@ -11,12 +11,19 @@ export const ProjectDetails = ({ projects, onImageClick }) => {
 
     return (
         <div className="projectDetails">
-            <section className="banner">
+            {/*<section className="banner">
                 <h1>{project.name}</h1>
                 <img src={project.image} alt="Image from project" onClick={()=> onImageClick(project.image)}></img>
-            </section>
+            </section>*/}
             <section className="gallery">
-                {/*Will map gallery later*/ }
+                {project.gallery.map((item, index) => (
+                    <figure key={index} className="gallerycard">
+                        <img src={item.image} alt={item.caption} onClick={() => onImageClick(item.image)} />
+                        <figcaption>{item.caption}</figcaption>
+                    </figure>
+                )
+
+                )}
             </section>
             <section className="projectPurpose">
                 <h2>Purpose</h2>

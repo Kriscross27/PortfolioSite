@@ -1,0 +1,68 @@
+.projectDetails {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.projectDetails .gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    align-items: start;
+    margin-bottom: 140px;
+}
+
+.projectDetails .gallery > *:nth-child(even) {
+    transform: translateY(80px);
+}
+
+.gallerycard {
+    margin: 0;
+    background-color: #130f22;
+    border: 1px solid #231c3d;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.gallerycard img {
+    width: 100%;
+    height: auto;
+    display: block;
+    cursor: zoom-in;
+}
+
+.gallerycard figcaption {
+    padding: 16px;
+    font-size: 0.95rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+    border-top: 1px solid #231c3d;
+}
+
+.projectPurpose,
+.projectAbout,
+.projectChallenges {
+    border-top: 2px solid #231c3d; 
+    padding-top: 32px; 
+    margin-bottom: 48px; 
+}
+
+    
+.projectPurpose h2,
+.projectAbout h2,
+.projectChallenges h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: 1.8rem;
+    color: #ffffff;
+}
+
+.projectPurpose p,
+.projectAbout p,
+.projectChallenges p {
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #cbd5e1;
+    max-width: 800px; 
+}
