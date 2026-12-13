@@ -71,7 +71,7 @@ const projects = [
         status: "Completed prototype",
         startDate: "N/A",
         endDate: "N/A",
-        image: projectimage1,
+        image: amh1,
         github: "N/A",
         purpose: `I played a lot of incremental games when I was younger and I still play alot of them now. I find them relaxing and of course its satisfying to see a number keep climbing. 
                     The purpose of this game is to showcase my favorite parts of the incremental genre and hopefully make something truly special.`,
