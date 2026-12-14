@@ -88,14 +88,12 @@ out
 
 # Nuxt.js build / generate output
 .nuxt
-dist
+
 
 # Gatsby files
 .cache/
-public
 
 # Vite / React build output
-dist/
 dist-ssr
 
 # VS Code editor files
