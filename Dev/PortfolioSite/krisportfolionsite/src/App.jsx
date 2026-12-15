@@ -28,6 +28,7 @@ import kwillcharacterpage from './assets/kwillcharacterpage.png'
 import kwillcharactercreator from './assets/kwillcharactercreator.png'
 import kwillcharacter from './assets/kwillcharacter.png'
 import kwillexport from './assets/kwillexport.png'
+import portfolio from './assets/Portfolio.png'
 
 
 
@@ -44,16 +45,16 @@ const projects = [
         endDate: "May 2026",
         image: kwillhome,
         github: "https://github.com/rzhalsa/kwill",
-        purpose: `Dnd is a table top game where immagination and creativity are a priority. One important part of dnd is creating your own character to interact 
-        with the world made by the dungeon master. To assist with this process, which could be difficult for new players, I with a group of 4 other students made a character sheet creator.`,
-        about: `I worked on this project with a group of 4 other students so a total of 5 including myself. I was excited that I was going to get to put my skills to the test when I heard
-        the group wanted to write the backend in C#. This project was a school project that we decided to work on for our capstone class, software engineering. In this class we used an agile
-        development enviroment and held scrum meetings twice a week. My tasks for the first sprint were to setup models for our mongoDB database, create the databse and have a rough api that
-        can fetch basic information the database. Throughout the other sprints I was making changes to our backend as needed by our frontend developers and developed a character sheet calculator
-        (Which was later replaced by something in the frontend that would make it easier). Eventually I tasked with setting up our login system in the backend and decided that postgre sql was
-        the best for our login system, as relationial databases have fixed data structure, better integrity and atomicy, and granular access control. This was one of my biggest learning experiences
+        purpose: `Dnd is a tabletop game where immagination and creativity are a priority. One important part of dnd is creating your own character to interact 
+        with the world made by the dungeon master. To assist with this process, which could be difficult for new players, I with a group of four other students made a character sheet creator.`,
+        about: `I worked on this project with a group of four other students so a total of five including myself. I was excited that I was going to get to put my skills to the test when I heard
+        the group wanted to write the backend in C#. This project was a school project that we decided to work on for our Software Engineering capstone class. In this class we used an Agile
+        development enviroment and held scrum meetings twice a week. My tasks for the first sprint were to set up models for our MongoDB database, create the database, and build a rough API that could fetch basic information from it.
+        Throughout the other sprints I was making changes to our backend as needed by our frontend developers and developed a character sheet calculator
+        (which was later replaced by something in the frontend that would make it easier). Eventually, I tasked with setting up our login system in the backend and decided that postgreSQL was
+        the best for our login system, as relational databases have fixed data structure and better integrity and atomicity. This was one of my biggest learning experiences
         and probably one of my favorite projects to work on.` ,
-        challenges: `The biggest challenge of this project was learning stuff like asp.net and entity framework core, which my knowledge of C# greatly assisted me with.`,
+        challenges: `The biggest challenge of this project was learning stuff like ASP.Net and Entity Framework Core, which my knowledge of C# greatly assisted me with.`,
         banner: projectimage1,
         gallery: [{ image: kwillhome, caption: "The home page of Kwill which you land on upon opening the site." },
             { image: kwillhelp, caption: "Help section of Kwill which will explain how the site works and how to navigate it." },
@@ -62,11 +63,11 @@ const projects = [
             { image: kwillcharacterpage, caption: "The character page before you create a character" },
             { image: kwillcharactercreator, caption: "Allows you to create a character using the information stored in our database" },
             { image: kwillcharacter, caption: "The character page after a character has been created and saved to our database." },
-            { image: kwillexport, caption: "Kwill allows you to export your character sheet as json" }]
+            { image: kwillexport, caption: "Kwill allows you to export your character sheet as JSON" }]
     },
     {
         id: "miners_haven",
-        name: "A miner's Haven",
+        name: "A Miner's Haven",
         teamsize: "1",
         status: "Completed prototype",
         startDate: "N/A",
@@ -106,7 +107,7 @@ const projects = [
         status: "Maintained",
         startDate: "N/A",
         endDate: "N/A",
-        image: "N/A",
+        image: portfolio,
         github: "https://github.com/Kriscross27/PortfolioSite",
         purpose: `The purpose of this site is to showcase projects that I contributed to or developed myself that have meaningfully contributed to my growth as a developer.`,
         about: `As previously stated the site is meant to showcase my skills and projects. A miner's Haven was the first project I started that is listed here, 
@@ -115,7 +116,7 @@ const projects = [
         challenges: `There were no major challenges except for learning react while developing the site which was only an issue at the start of project afterwards it was smooth sailing.
         The feature most difficult to implement would have to be the lightbox or the transition effects, as they used mutiple of reacts features that are interwoven together.`,
         banner: projectimage1,
-        gallery: [{ image: "", caption: "" }]
+        gallery: [{ image: portfolio, caption: "Front page of this website." }]
     }
     ]
 
@@ -161,13 +162,12 @@ function App() {
                         <h1 className="animate-item">ABOUT ME</h1>
                         <div className="AboutContent">
                             <img className="animate-item profile-image" src={profilePic}></img>
-                            <p className="animate-item about">Hello and Welcome!</p>
-                            <p className="animate-item about">My Name is Kristopher Duffy and I am an aspiring Software developer and game developer.
-                                My journey started in middle school when I wanted to learn how to create video games. I started off on a platform called roblox which made game development easy and accessable
-                                to anyone of any age. My first game was a simple platformer where the goal was for the player to climb a tower after that I worked on one of my most enjoyable projects, Mining icremental.
-                                A simple incremental game where you have to mine ore to buy upgrades and progress through the world. In highschool, I branched out and learned web development and a bit more about software
-                                development, this is where I was exposed to Python as it was the primary language taught at my school. In college I learned more languages, Java, C, C++, C#, and Sql. C# was the only language
-                                out those I just listed I learned completely on my own. It was when I started working on terraria mods and I wanted to separate from roblox to make games in unity instead. For my final year in
+                            <p className="animate-item about">Hello and welcome!</p>
+                            <p className="animate-item about">My Name is Kristopher Duffy and I am an aspiring software developer and game developer.
+                                        My journey started in middle school when I wanted to learn how to create video games. I started off on a platform called Roblox which made game development easy and accessible
+                                to anyone of any age. My first game was a simple platformer where the goal was for the player to climb a tower. After that, I worked on one of my most enjoyable projects: Mining Incremental, a simple incremental game where you have to mine ore to buy upgrades and progress through the world. In highschool, I branched out and learned web development and a bit more about software
+                                development; this is where I was exposed to Python as it was the primary language taught at my school. In college I learned more languages, Java, C, C++, C#, and SQL. C# was the only language
+                                out of those I just listed I learned completely on my own. It was when I started working on Terraria mods and I wanted to separate from Roblox to make games in unity instead. For my final year in
                                 college my C# knowledge came in handy as I overheard a group of 4 students discussing using C# for their backend. Confident in my skills I offered to assist in a project that I consider the biggest
                                 learning experience of my career thus far.
                             </p>
@@ -179,8 +179,8 @@ function App() {
                             </div>
                             <div className="Education animate-item">
                                 <h3>Education</h3>
-                                <p className="School">School: bloomsburg University of Pennsylvania</p>
-                                <p className="Degree">Degree: Bachelors of Science in Computer Science</p>
+                                <p className="School">School: Bloomsburg University of Pennsylvania</p>
+                                <p className="Degree">Degree: Bachelor of Science in Computer Science</p>
                             </div>
                             <div className="Email animate-item">
                                 <h3>Email</h3>
